@@ -1,0 +1,25 @@
+-- ----------------------------------------------------- 
+-- Autostart (Lua)
+-- ----------------------------------------------------- 
+
+hl.on("hyprland.start", function()
+    hl.exec_cmd("dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
+    hl.exec_cmd("swww init")
+    hl.exec_cmd("hyprpm reload -n")
+    hl.exec_cmd("hyprpm enable hy3")
+    hl.exec_cmd("wl-gammarelay-rs")
+    hl.exec_cmd("dunst")
+    -- hl.exec_cmd("~/.scripts/lockscreentime.sh")
+    hl.exec_cmd("~/.scripts/updatewal-swww.sh")
+    hl.exec_cmd("~/.config/hypr/gtk.sh")
+    -- hl.exec_cmd("hyprctl setcursor Bibata-Modern-Classic 20")
+    hl.exec_cmd("~/.config/waybar/launch.sh")
+    hl.exec_cmd("wl-paste --watch cliphist store")
+    hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
+    hl.exec_cmd("udiskie &")
+    hl.exec_cmd("nm-applet")
+    -- hl.exec_cmd("rog-control-center")
+    hl.exec_cmd("warp-taskbar")
+
+    hl.exec_cmd("busctl --user -- call rs.wl-gammarelay / rs.wl.gammarelay UpdateTemperature n -2500")
+end)
