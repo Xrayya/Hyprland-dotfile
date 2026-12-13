@@ -1,8 +1,9 @@
 {
-  "workspace": {
-    "library": ["/usr/share/hypr/stubs"]
+  "runtime": {
+    "version": "Lua 5.5"
   },
-  "diagnostics": {
-    "globals": ["hl"]
+  "workspace": {
+    "library": ["/usr/share/hypr/stubs"],
+    "checkThirdParty": false
   }
 }
