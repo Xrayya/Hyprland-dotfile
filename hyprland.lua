@@ -201,13 +201,6 @@ hl.config({
 	},
 })
 
--- See https://wiki.hypr.land/configuring/layouts/scrolling-layout/ for more
-hl.config({
-	scrolling = {
-		fullscreen_on_one_column = true,
-	},
-})
-
 ----------------
 ----  MISC  ----
 ----------------
